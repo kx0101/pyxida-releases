@@ -1,52 +1,51 @@
 {
-  "version": "0.9.1",
-  "notes": "### Fixed\n- Sync: a file renamed by changing only upper or lower case (for example by an agent) no longer stays stuck as \"File could not be read.\" on Mac and Windows. The rename now syncs to your other devices.\n- Sync: one file whose change was set aside on this device can no longer stop sync for every other file with \"Waiting for the rejected batch's remote heads\".\n- Sync: when two devices create a file with the same name (or a name that differs only in upper or lower case) before syncing, every device now ends up with the same file. The other version is kept as a conflict instead of leaving the devices different.\n- Sync: conflict copies made on two devices at once no longer collide and multiply. Each copy carries a short tag of the device that made it, and a copy of a copy is not renamed again.\n- Sync: Keep both now also works for project files and for name collisions.",
-  "pub_date": "2026-12-12T19:36:59.620Z",
+  "version": "0.9.2",
+  "notes": "### Changed\n- Good morning opens any time from the Day summary button on Today, not only once in the morning.\n- Good morning is wider and easier to read: what to start with comes first, then your meetings with your free time in one line. The day bar and its legend are gone.\n- Copy for standup is short: only top-level tasks, at most five per day, then how many more.\n\n### Fixed\n- Good morning: \"and N more\" is now a button that shows the rest of yesterday's tasks, and long titles wrap instead of being cut off.",
+  "pub_date": "2026-12-16T12:53:16.231Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXZrbG1jSm1DTWFRUFJJOUFYeWRDeXFQMnVZZ3MwdldmdWpSZjQwUjRaWDlCSVhLL2xFeWJtcTlpODVJQU5vaXdFWGVoRXhZeFpTcklTN1NMWFhSc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzNTI3CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMQp5V1BKbloxeU1SYTB3aGFVREJ5b3pQN1dnVjF3WGFUbG9WYVpiUlFyaFkzNjNiblg2aENnNlFCdUcwUUZFWkoxUjdjRFhHTlRyTHhGaGlwcVg4SEVDdz09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXIrL2lhdW13U2p4QUdvS202VXZLZmFIRHk2Z2k4S1JNazRqZ0htMWdmclFCRkVPdnBOUzdycFVHL2JGdFUwa0JQcGljYzM2cHJYc0ZUb0UyTG81SHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0Nzg5CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMgpJU2hkcmN6VUxmaVQwSXgwYzVRMkVicktLb0plOElvdmRzQzY0TzVlUERCVlJmZCtYY3VhdkF0UC91ckhMckM0Y2xSUk1GMmlrRmd4TkpUYkRkVDBBZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXZrbG1jSm1DTWFRUFJJOUFYeWRDeXFQMnVZZ3MwdldmdWpSZjQwUjRaWDlCSVhLL2xFeWJtcTlpODVJQU5vaXdFWGVoRXhZeFpTcklTN1NMWFhSc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzNTI3CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMQp5V1BKbloxeU1SYTB3aGFVREJ5b3pQN1dnVjF3WGFUbG9WYVpiUlFyaFkzNjNiblg2aENnNlFCdUcwUUZFWkoxUjdjRFhHTlRyTHhGaGlwcVg4SEVDdz09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXIrL2lhdW13U2p4QUdvS202VXZLZmFIRHk2Z2k4S1JNazRqZ0htMWdmclFCRkVPdnBOUzdycFVHL2JGdFUwa0JQcGljYzM2cHJYc0ZUb0UyTG81SHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0Nzg5CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMgpJU2hkcmN6VUxmaVQwSXgwYzVRMkVicktLb0plOElvdmRzQzY0TzVlUERCVlJmZCtYY3VhdkF0UC91ckhMckM0Y2xSUk1GMmlrRmd4TkpUYkRkVDBBZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_universal.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXZrbG1jSm1DTWFRUFJJOUFYeWRDeXFQMnVZZ3MwdldmdWpSZjQwUjRaWDlCSVhLL2xFeWJtcTlpODVJQU5vaXdFWGVoRXhZeFpTcklTN1NMWFhSc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzNTI3CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMQp5V1BKbloxeU1SYTB3aGFVREJ5b3pQN1dnVjF3WGFUbG9WYVpiUlFyaFkzNjNiblg2aENnNlFCdUcwUUZFWkoxUjdjRFhHTlRyTHhGaGlwcVg4SEVDdz09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXIrL2lhdW13U2p4QUdvS202VXZLZmFIRHk2Z2k4S1JNazRqZ0htMWdmclFCRkVPdnBOUzdycFVHL2JGdFUwa0JQcGljYzM2cHJYc0ZUb0UyTG81SHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0Nzg5CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMgpJU2hkcmN6VUxmaVQwSXgwYzVRMkVicktLb0plOElvdmRzQzY0TzVlUERCVlJmZCtYY3VhdkF0UC91ckhMckM0Y2xSUk1GMmlrRmd4TkpUYkRkVDBBZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_universal.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXZrbG1jSm1DTWFRUFJJOUFYeWRDeXFQMnVZZ3MwdldmdWpSZjQwUjRaWDlCSVhLL2xFeWJtcTlpODVJQU5vaXdFWGVoRXhZeFpTcklTN1NMWFhSc1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzNTI3CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMQp5V1BKbloxeU1SYTB3aGFVREJ5b3pQN1dnVjF3WGFUbG9WYVpiUlFyaFkzNjNiblg2aENnNlFCdUcwUUZFWkoxUjdjRFhHTlRyTHhGaGlwcVg4SEVDdz09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_universal.app.tar.gz"
-    },
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXJKcHYzOTFJS2R1MWROM2ZOSFZuSjhVQk1CSUMrczBHYVB0ZmRzNnk4RXJaNFVMSWcwVFRHOHFXQnJNK0N4cUZ3SnloM2ZxYXV2VUR2UXQ3dDh4c3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzOTE5CWZpbGU6UHl4aWRhXzAuOS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjkuMQpaKzgzcmFKa2xNcUFDS1FFR3MxSnc2cmN5cVM5dnJTdEdLUmFndXNxNG0vWkliUnltLy9iL1hHc2piQU1aYzVDSHNUeWxFL1ZodjIzU2dqeTY4dGpBQT09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_x64_en-US.msi"
-    },
-    "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXJKcHYzOTFJS2R1MWROM2ZOSFZuSjhVQk1CSUMrczBHYVB0ZmRzNnk4RXJaNFVMSWcwVFRHOHFXQnJNK0N4cUZ3SnloM2ZxYXV2VUR2UXQ3dDh4c3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzOTE5CWZpbGU6UHl4aWRhXzAuOS4xX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjkuMQpaKzgzcmFKa2xNcUFDS1FFR3MxSnc2cmN5cVM5dnJTdEdLUmFndXNxNG0vWkliUnltLy9iL1hHc2piQU1aYzVDSHNUeWxFL1ZodjIzU2dqeTY4dGpBQT09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_x64_en-US.msi"
-    },
-    "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXVqaExWWTk5UkYrc2Q2dmxocXArcVF6UHZ4emxlMFNkdktQSmVJVnVzbDk2c2RSTFZRaC9icDZUTE05Q016TkdoTUlDVHdaTDJmN2huSU1heDM4Z0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTAzOTE5CWZpbGU6UHl4aWRhXzAuOS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMQpkdWx4RDNpb1ptNW52TXJtZW5xUEgrVHJmZmVYY2Y1Q3BFRUVqTlkwSWdHM0xXbHlYVHhrNEFGTmJXdVZUUGtEcjNpWVpzSC9NMEVYaVVwZS95SnNDdz09Cg==",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXIrL2lhdW13U2p4QUdvS202VXZLZmFIRHk2Z2k4S1JNazRqZ0htMWdmclFCRkVPdnBOUzdycFVHL2JGdFUwa0JQcGljYzM2cHJYc0ZUb0UyTG81SHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI0Nzg5CWZpbGU6UHl4aWRhLmFwcC50YXIuZ3oJdmVyc2lvbjowLjkuMgpJU2hkcmN6VUxmaVQwSXgwYzVRMkVicktLb0plOElvdmRzQzY0TzVlUERCVlJmZCtYY3VhdkF0UC91ckhMckM0Y2xSUk1GMmlrRmd4TkpUYkRkVDBBZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_universal.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSWdzMGdMdmNYRjNBeG1DbUVJYks2NnNDdVk3SG9tSlBIQy9JWHFNMkZ6UVhrLzNUQ0JweGY4UWdDd0ZnM3p4enZJYnlGb2hLTE1qdkFiSjYvN044T2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MjA3CWZpbGU6UHl4aWRhXzAuOS4xX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjEKakdESCtZSnRSM2FoNHc0NXdIUHFrRG52ZWhwOVNWYjNEeXdaR2Z5RjBnSS9NelRKNmZleENiS1AwRUpyUDFHa0t0VUhmVVA5Z1Fadm9DM1FNM3V3QkE9PQo=",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXBDTWFlUmtLUDVTbWtXU2RMYWl5TjJyZnZrZWZnQTVCNENtM3pPeThKV1hpd1hGT29MNVRNMW1NUHVLSnlGU0kwWk1MWFNxb01zZWx5MXBBYVNzeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NDg2CWZpbGU6UHl4aWRhXzAuOS4yX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjIKM2pvTlF0Q3J3b2xQZkl3TU5vQzJJQnZpNDNKKzJzcUhMMDBYbG1BL1ZzeDZkNGRIRjcwVGxWZTJQZmg2cnRXT05pUHdZeDIvSWkveGRnbXo4bkk5QXc9PQo=",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSWdzMGdMdmNYRjNBeG1DbUVJYks2NnNDdVk3SG9tSlBIQy9JWHFNMkZ6UVhrLzNUQ0JweGY4UWdDd0ZnM3p4enZJYnlGb2hLTE1qdkFiSjYvN044T2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MjA3CWZpbGU6UHl4aWRhXzAuOS4xX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjEKakdESCtZSnRSM2FoNHc0NXdIUHFrRG52ZWhwOVNWYjNEeXdaR2Z5RjBnSS9NelRKNmZleENiS1AwRUpyUDFHa0t0VUhmVVA5Z1Fadm9DM1FNM3V3QkE9PQo=",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXBDTWFlUmtLUDVTbWtXU2RMYWl5TjJyZnZrZWZnQTVCNENtM3pPeThKV1hpd1hGT29MNVRNMW1NUHVLSnlGU0kwWk1MWFNxb01zZWx5MXBBYVNzeXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NDg2CWZpbGU6UHl4aWRhXzAuOS4yX2FtZDY0LkFwcEltYWdlCXZlcnNpb246MC45LjIKM2pvTlF0Q3J3b2xQZkl3TU5vQzJJQnZpNDNKKzJzcUhMMDBYbG1BL1ZzeDZkNGRIRjcwVGxWZTJQZmg2cnRXT05pUHdZeDIvSWkveGRnbXo4bkk5QXc9PQo=",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXBTTzhSSUpiQzJXSXg1Z0VnNWk2aHRuU3NKWjNJYTRjOHY1cGw5NU9yanZGYVNYaHFTV0xRRStMRDJsRk9OaVZhcFpxazZkSEFkYTl6bmFlOXR2REFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MjA3CWZpbGU6UHl4aWRhXzAuOS4xX2FtZDY0LmRlYgl2ZXJzaW9uOjAuOS4xCmFpMFpwcnhwT0tkd0pPV0hZelpaSm5IbTZ1bHFDUW9RTW83REM2VHhTRndVWE9rUmtmaERJS1ZpS0dTRHZVZFhYRXcreXduS0tSZkc0UzF6M040TEJRPT0K",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida_0.9.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSWhpSWZVSlFKVVRacDdEWERJZFRSbUJielg4dEVad1FxRGU3eG1CbHFaRjhGVVJuaGd0L0ZTZ1E5alMwT2IwMkVvUkg2YnhZcDFMbmdZdlFtT0xWZEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NDg1CWZpbGU6UHl4aWRhXzAuOS4yX2FtZDY0LmRlYgl2ZXJzaW9uOjAuOS4yClBkOExCWEd5SmNLVm1NMk5wcWVTVGxsVTAvNjZzL2VyYms5MFQzN05UQk9raVBlY3dueGQvSDVEZWl1UHp6NGtkSElkV2JpN3JmaVY5ajJzd2VUOURnPT0K",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSW5GblBCQ0xNdVB6TmQxaGNMeGp0STJZWFVHbEhjVkZQQ3FiZWxOOFNJZ1NVZ2NQdFdFMlBGaGdWZTMrTmpEdFQzck5ZSHlRR1FiQmtENFV6QU9zL2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTA0MjA3CWZpbGU6UHl4aWRhLTAuOS4xLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuOS4xCkxEV1FZS0o3MFZnWm83Ym51TldSREJnVjh2aTJ5Y040b3R4VkNRZ1hWL1MwUndRQkgweFh0OHNoWFBQbEZjc0l3eUNiWWc4RWN4SkZGR1g0WkRTREFBPT0K",
-      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.1/Pyxida-0.9.1-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSXNCajZxZUo1NVZhaFFuOTFSZ1RHcUUwNnc0R04rZFdIQytZZEhKNnhQcFdNOFR5V2N3MDY3TngxbSt0cTlrS2RzZEtvUVhNTGRHamFXNFZnamQ5NlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NDg2CWZpbGU6UHl4aWRhLTAuOS4yLTEueDg2XzY0LnJwbQl2ZXJzaW9uOjAuOS4yCmFnUlVjWXRMMEg0eXpvNVhldXVFSmJReHEyZDlJbkoyK1lSNndDM29KMXNna09PSVgwRnJudERFOHNZS0lMRzhsajU4cHVVbmlzdTlyZUdMbkUyakRnPT0K",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida-0.9.2-1.x86_64.rpm"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSW1UdU9UbTFwRXl3UklQN0VLQUsvQmZEQStPcDV5ZUZxZnVoc0JVbG1vbWZrbEZMeDZjRWYzTVZUYWRZbXgxbWd1MFd5ajFGbURUV2c2R0pURm5tUVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NTg5CWZpbGU6UHl4aWRhXzAuOS4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjkuMgovOXFkdG13NURwcnovUXdzKzhnU1BzdEp3eVNZVU5KK0RjajhTK0JJamJOSldTbkhFVmM0azcwclJBUkQzSlJvRHBuQS84NG05Y0NvdERIblBqRitEZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_x64_en-US.msi"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSW1UdU9UbTFwRXl3UklQN0VLQUsvQmZEQStPcDV5ZUZxZnVoc0JVbG1vbWZrbEZMeDZjRWYzTVZUYWRZbXgxbWd1MFd5ajFGbURUV2c2R0pURm5tUVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NTg5CWZpbGU6UHl4aWRhXzAuOS4yX3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjkuMgovOXFkdG13NURwcnovUXdzKzhnU1BzdEp3eVNZVU5KK0RjajhTK0JJamJOSldTbkhFVmM0azcwclJBUkQzSlJvRHBuQS84NG05Y0NvdERIblBqRitEZz09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_x64_en-US.msi"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTMVBVYnA1V2NkSW0vb2h3M3h2dDhJSDMxZ2kzOU1abGowbHMxaFJiTTluQzJPc1ExZzRTbWNocmxqYzRkc0ZXTk0xUTFsNmlpcFIvei9laTJtZ1NLTjhMRW4wOEZQNVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDI1NTg5CWZpbGU6UHl4aWRhXzAuOS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjkuMgpVQi92TmFYVjRTNGhMc1RXenpvV3NKaVZkVENBNmdWNFpGZk1BOTJXa1ZudWpkSS9LZ2lIYm9oMG81ZkF6L21UOVNsZG1LRFpWbmthRHRXdzFmaEFBUT09Cg==",
+      "url": "https://github.com/kx0101/pyxida-releases/releases/download/v0.9.2/Pyxida_0.9.2_x64-setup.exe"
     }
-  },
-  "critical": true
+  }
 }
